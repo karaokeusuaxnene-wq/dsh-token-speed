@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Token 速度",
+    "description": "实时显示模型 token 输出速度（tok/s），停靠在顶部「网速」胶囊右侧，可拖动并记忆位置。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Token Speed",
+    "description": "Live model token output speed (tok/s) pill docked next to the network traffic pill; draggable with remembered position."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "dsh-token-speed",
+  "version": "0.1.0",
+  "description": "实时显示模型 token 输出速度（tok/s）的可拖动胶囊：停靠在状态栏，可拖到任意位置并记忆；装了 dsh-live-token-stats 时直接取它按 DeepSeek 词表数出的真数，没有时退回本地估算。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/client.js",
+    "lib/index.js",
+    "cordis.patch.yml",
+    "locale/",
+    "assets/",
+    "README.md",
+    "LICENSE",
+    "docs/"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "token",
+    "speed",
+    "tok/s",
+    "status-bar"
+  ],
+  "license": "MIT",
+  "author": "OWNER",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OWNER/dsh-token-speed.git"
+  },
+  "homepage": "https://github.com/OWNER/dsh-token-speed#readme",
+  "bugs": {
+    "url": "https://github.com/OWNER/dsh-token-speed/issues"
+  },
+  "scripts": {},
+  "engines": {
+    "node": ">=20"
+  }
+}
