@@ -1,4 +1,4 @@
-﻿---
+---
 name: dsh-token-speed
 description: 在 DeepSeek Harness（DSH）界面上实时显示模型 token 输出速度（tok/s）的可拖动胶囊。当用户想看到当前回复每分钟/每秒吐字速度、怀疑 DSH 输出变慢、或想对比不同模型的生成速度时使用。
 ---
