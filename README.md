@@ -34,7 +34,7 @@ token 数有两种来源，胶囊会自动挑更好的那个：
 ## 安装
 
 ```powershell
-dsh plugin --profile desktop add github:OWNER/dsh-token-speed
+dsh plugin --profile desktop add github:karaokeusuaxnene-wq/dsh-token-speed
 ```
 
 或本地目录：

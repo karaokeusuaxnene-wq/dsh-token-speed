@@ -36,14 +36,17 @@
     "status-bar"
   ],
   "license": "MIT",
-  "author": "OWNER",
+  "author": {
+    "name": "karaokeusuaxnene-wq",
+    "url": "https://github.com/karaokeusuaxnene-wq"
+  },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/OWNER/dsh-token-speed.git"
+    "url": "git+https://github.com/karaokeusuaxnene-wq/dsh-token-speed.git"
   },
-  "homepage": "https://github.com/OWNER/dsh-token-speed#readme",
+  "homepage": "https://github.com/karaokeusuaxnene-wq/dsh-token-speed#readme",
   "bugs": {
-    "url": "https://github.com/OWNER/dsh-token-speed/issues"
+    "url": "https://github.com/karaokeusuaxnene-wq/dsh-token-speed/issues"
   },
   "scripts": {},
   "engines": {
